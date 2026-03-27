@@ -1,0 +1,17 @@
+body{
+  background:
+  linear-gradient(50deg, white, pink);
+}
+
+.register__content{
+  background-color: white;
+  text-align: center;
+}
+
+.register__ttl {
+  color: pink;
+}
+
+.form__button-submit {
+  background: linear-gradient(50deg, white, pink);
+}
